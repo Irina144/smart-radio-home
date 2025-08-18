@@ -4,9 +4,12 @@ public class Radio {
     public static final int MIN_VOLUME = 0;
     public static final int MAX_VOLUME = 100;
 
-    private final int stationCount; // кол-во станций (задаётся конструктором)
-    private int currentStation;     // [0 .. stationCount-1]
-    private int currentVolume;      // [0 .. 100]
+    // Кол-во станций задаётся конструктором (по умолчанию 10)
+    private final int stationCount;
+
+    // Текущее состояние
+    private int currentStation; // 0..stationCount-1
+    private int currentVolume;  // 0..100
 
     public Radio() {
         this(10);
